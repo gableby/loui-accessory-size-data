@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: Accessory sizing reference data (belt length, belt width, hat size, scarf weight)
+message: If you use these tables, please cite them as below.
+type: dataset
+authors:
+  - name: Loui
+    website: "https://louishop.com"
+repository-code: "https://github.com/gableby/loui-accessory-size-data"
+url: "https://louishop.com/pages/open-data"
+license: CC-BY-4.0
+date-released: "2026-12-21"
+keywords:
+  - sizing chart
+  - belt size
+  - hat size
+  - scarf weight
+  - momme
